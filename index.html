@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>GIS UMKM & Kuliner Lokal</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css"
+  />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"
+  />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="sidebar">
+    <h2>GIS UMKM & Kuliner Lokal</h2>
+    <label for="categoryFilter">Filter Kategori:</label>
+    <select id="categoryFilter">
+      <option value="">-- Semua Kategori --</option>
+      <option value="Warung Makan">Warung Makan</option>
+      <option value="Kafe">Kafe</option>
+      <option value="Restoran">Restoran</option>
+      <option value="Pedagang Kaki Lima">Pedagang Kaki Lima</option>
+      <option value="Toko Oleh-Oleh">Toko Oleh-Oleh</option>
+      <option value="Pasar Tradisional">Pasar Tradisional</option>
+    </select>
+
+    <input
+      type="text"
+      id="searchBox"
+      placeholder="Cari nama lokasi..."
+      autocomplete="off"
+    />
+
+    <ul id="locationList"></ul>
+
+    <button id="btnGuide">Cara Penggunaan</button>
+  </div>
+
+  <div id="map"></div>
+
+  <!-- Guide Modal -->
+  <div id="guideModal" class="modal">
+    <div class="modal-content">
+      <span id="closeGuide" class="close">&times;</span>
+      <h3>Panduan Penggunaan Aplikasi</h3>
+      <ol>
+        <li>Klik di peta untuk menambahkan lokasi UMKM atau kuliner baru.</li>
+        <li>Isi nama dan pilih kategori tempat.</li>
+        <li>Gunakan filter kategori dan pencarian untuk menemukan lokasi dengan cepat.</li>
+        <li>Klik marker untuk melihat detail, edit, atau hapus lokasi.</li>
+        <li>Seret marker untuk mengubah posisi lokasi (edit posisi).</li>
+      </ol>
+    </div>
+  </div>
+
+  <div id="toast"></div>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.3/dist/leaflet.js"
+  ></script>
+  <script
+    src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"
+  ></script>
+  <script src="script.js"></script>
+</body>
+</html>
